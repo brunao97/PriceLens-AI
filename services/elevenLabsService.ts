@@ -6,7 +6,7 @@
 
 // Usando 'Rachel' - Uma voz clara e neutra que se adapta perfeitamente ao PT-BR no modelo Flash v2.5
 // A voz anterior (George) tinha sotaque britânico forte.
-const VOICE_ID = "rpNe0HOx7heUulPiOEaG"; 
+const VOICE_ID = "Qrdut83w0Cr152Yb4Xn3"; 
 
 // Modelo Flash v2.5 é o estado da arte para latência e suporta PT-BR nativamente
 const MODEL_ID = "eleven_flash_v2_5"; 
