@@ -1,0 +1,7 @@
+{
+  "name": "PriceLens AI",
+  "description": "Detecção de produtos em tempo real e comparação de preços usando sua webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
